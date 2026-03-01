@@ -1,0 +1,6 @@
+*.exe
+Virtual Machines/
+bin/
+.txt
+output.txt
+logs/
